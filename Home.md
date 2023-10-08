@@ -9,4 +9,4 @@
 | | | | | |
 | rotation on UI of MMD /PMXE<br>(euler angles direction) | model-rightward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
 | bone rotation of MMD vmd file<br>(quaternion axis-angle direction) | model-rightward | model-downward | model-frontward | |
-| camera rotation of MMD vmd file<br>(euler angles direction) | model-leftward | model-upward | model-backward | order: body-y-x-z<>(yaw-pitch-roll) |
+| camera rotation of MMD vmd file<br>(euler angles direction) | model-leftward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
