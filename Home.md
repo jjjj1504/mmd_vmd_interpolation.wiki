@@ -1,12 +1,12 @@
 
 ### Direction Definition
 
-|     | x   | y   | z   | notes |
-| :-- | :-- | :-- | :-- | :-- |
-| translation on UI of MMD / PMXE | model-leftward | model-upward | model-frontward |  |
-| bone translation of MMD vmd file | model-leftward | model-upward | model-backward | left-handed system |
-| camera translation of MMD vmd file | model-leftward | model-upward | model-backward | left-handed system |
+| file | part | x   | y   | z   | notes |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| MMD / PMXE UI | translation | model-leftward | model-upward | model-frontward |  |
+| vmd file | bone translation | model-leftward | model-upward | model-backward | left-handed system |
+| vmd file | camera translation | model-leftward | model-upward | model-backward | left-handed system |
 | | | | | |
-| rotation on UI of MMD /PMXE<br>(euler angles direction) | model-rightward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
-| bone rotation of MMD vmd file<br>(quaternion axis-angle direction) | model-rightward | model-downward | model-frontward | |
-| camera rotation of MMD vmd file<br>(euler angles direction) | model-leftward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
+| MMD / PMXE UI | rotation<br>(euler angles direction) | model-rightward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
+| vmd file | bone rotation <br>(quaternion axis-angle direction) | model-rightward | model-downward | model-frontward | |
+| vmd file | camera rotation<br>(euler angles direction) | model-leftward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
