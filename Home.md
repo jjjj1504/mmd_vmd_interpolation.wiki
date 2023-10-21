@@ -8,5 +8,5 @@
 | vmd file | camera translation | model-leftward | model-upward | model-backward | left-handed system |
 | | | | | |
 | MMD/PMXE | rotation<br>(euler angles direction) | model-rightward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
-| vmd file | bone rotation <br>(quaternion axis-angle) | model-rightward | model-downward | model-frontward | |
+| vmd file | bone rotation <br>(quaternion axis&#x2011;angle) | model-rightward | model-downward | model-frontward | |
 | vmd file | camera rotation<br>(euler angles direction) | model-leftward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
