@@ -3,10 +3,10 @@
 
 | file | part | x   | y   | z   | notes |
 | :-- | :-- | :-- | :-- | :-- | :-- |
-| MMD/PMXE | translation | model-leftward | model-upward | model-frontward |  |
-| vmd file | bone translation | model-leftward | model-upward | model-backward | left-handed system |
-| vmd file | camera translation | model-leftward | model-upward | model-backward | left-handed system |
+| MMD/PMXE | translation | model&#x2011;leftward | model&#x2011;upward | model&#x2011;frontward |  |
+| vmd file | bone translation | model&#x2011;leftward | model&#x2011;upward | model&#x2011;backward | left&#x2011;handed system |
+| vmd file | camera translation | model&#x2011;leftward | model&#x2011;upward | model&#x2011;backward | left&#x2011;handed system |
 | | | | | |
-| MMD/PMXE | rotation<br>(euler angles direction) | model-rightward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
-| vmd file | bone rotation <br>(quaternion&nbsp;axis&#x2011;angle) | model-rightward | model-downward | model-frontward | |
-| vmd file | camera rotation<br>(euler angles direction) | model-leftward | model-upward | model-backward | order: body-y-x-z<br>(yaw-pitch-roll) |
+| MMD/PMXE | rotation<br>(euler angles direction) | model&#x2011;rightward | model&#x2011;upward | model&#x2011;backward | order: body-y-x-z<br>(yaw-pitch-roll) |
+| vmd file | bone rotation <br>(quaternion&nbsp;axis&#x2011;angle) | model&#x2011;rightward | model&#x2011;downward | model&#x2011;frontward | |
+| vmd file | camera rotation<br>(euler angles direction) | model&#x2011;leftward | model&#x2011;upward | model&#x2011;backward | order: body-y-x-z<br>(yaw-pitch-roll) |
